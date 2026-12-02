@@ -1,0 +1,12 @@
+Submission: 01a2385f-fade-76a8-a3df-545c7a94be90
+Competition: u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6
+Title: The Most Honest Warning Label for Humans
+Repo: https://github.com/shelbyxxx1/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-entry
+Commit: fc0d4c7ebf2e3f3a2b69a8ae3fe56deecb4e81cc
+Champion line: WARNING: Turns a tiny task into a moral referendum, then completes it at midnight for the applause of nobody.
+Line: 109 chars, 19 words; entry.txt 110 chars incl. newline, 1 line, UTF-8.
+Kit check: 16 pass / 0 failed / 5 skip (local); owner view: all checks pass, stage scored on dev phase.
+Build route: Codex 0.80.0 via Xingchi, model gpt-6.1-sol (gpt-6-astra 404), session 01a2384a-63b0-7933-8413-ba6f9a2fe710, 288,852 tokens.
+Bundle sha256: 582fee0cfbf7c713d3e17460b6a21f21993f65baba772dfa0392c21e99a873db
+Submitted: 2026-12-02T20:09:03Z (2026-12-03 03:09 WIB). Deadline 2026-12-03T14:20:00Z (21:20 WIB).
+Result due: 2026-12-25T18:20:00Z. Blind rounds: no rank/score visible until round 1 is judged (cutoff 2026-12-03T00:17:44Z).
